@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>English with Muqadas</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;line-height:1.6;color:#243047;background:#f7f9fc}
+header{background:linear-gradient(135deg,#315cdb,#6c63d9);color:white;padding:18px 7%;position:sticky;top:0;z-index:10}
+nav{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.logo{font-size:1.35rem;font-weight:700}
+nav a{color:white;text-decoration:none;margin-left:18px;font-size:.95rem}
+.hero{padding:75px 7%;background:linear-gradient(135deg,#eef3ff,#fff);display:grid;grid-template-columns:1.4fr 1fr;gap:35px;align-items:center}
+.hero h1{font-size:clamp(2.2rem,5vw,4rem);line-height:1.1;margin-bottom:18px}
+.hero h1 span{color:#315cdb}
+.hero p{font-size:1.1rem;max-width:620px;color:#536174;margin-bottom:25px}
+.btn{display:inline-block;background:#315cdb;color:white;padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:700;margin-right:8px}
+.btn.alt{background:white;color:#315cdb;border:2px solid #315cdb}
+.card-hero{background:white;border-radius:22px;padding:30px;box-shadow:0 15px 40px #24304718}
+.card-hero h3{margin-bottom:12px}
+.progress{height:10px;background:#e8ecf5;border-radius:10px;overflow:hidden;margin:15px 0}
+.progress div{height:100%;width:72%;background:#315cdb}
+section{padding:60px 7%}
+.section-title{text-align:center;margin-bottom:32px}
+.section-title h2{font-size:2rem}
+.section-title p{color:#657287}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:white;padding:25px;border-radius:16px;box-shadow:0 8px 25px #24304710;border:1px solid #e9edf5}
+.card h3{margin:12px 0 7px}
+.card p{color:#657287;font-size:.95rem}
+.icon{font-size:2rem}
+.lesson-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.lesson{background:white;border-left:5px solid #315cdb;padding:22px;border-radius:12px;box-shadow:0 7px 20px #24304710}
+.lesson a{display:inline-block;margin-top:10px;color:#315cdb;font-weight:700;text-decoration:none}
+.about{background:#eef3ff}
+.about-box{max-width:850px;margin:auto;text-align:center}
+.contact{background:#fff}
+form{max-width:600px;margin:auto;display:grid;gap:14px}
+input,textarea{padding:13px;border:1px solid #d8deea;border-radius:9px;font:inherit}
+textarea{min-height:130px}
+footer{background:#1f2940;color:white;text-align:center;padding:25px}
+@media(max-width:800px){
+nav a{margin-left:8px;font-size:.8rem}.hero{grid-template-columns:1fr;padding-top:50px}
+.grid{grid-template-columns:repeat(2,1fr)}.lesson-grid{grid-template-columns:1fr}
+}
+@media(max-width:480px){nav{align-items:flex-start;flex-direction:column}nav a{margin:0 10px 0 0}.grid{grid-template-columns:1fr}.hero{padding-left:5%;padding-right:5%}section{padding-left:5%;padding-right:5%}}
+</style>
+</head>
+<body>
+<header>
+<nav>
+<div class="logo">📚 English with Muqadas</div>
+<div>
+<a href="#home">Home</a><a href="#classes">Classes</a><a href="#grammar">Grammar</a><a href="#about">About</a><a href="#contact">Contact</a>
+</div>
+</nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+<div>
+<h1>Master Matric English <span>with Confidence.</span></h1>
+<p>Simple explanations, useful notes, grammar practice and exam-focused resources for Pakistani Class 9 & 10 students.</p>
+<a class="btn" href="#classes">Start Learning</a>
+<a class="btn alt" href="#grammar">Grammar</a>
+</div>
+<div class="card-hero">
+<h3>🎯 Your Learning Hub</h3>
+<p>Build your English skills step by step.</p>
+<div class="progress"><div></div></div>
+<p><strong>Lessons</strong> • Grammar • Practice • Important Questions</p>
+</div>
+</section>
+
+<section id="classes">
+<div class="section-title"><h2>Choose Your Class</h2><p>Start with the level you're studying.</p></div>
+<div class="grid">
+<div class="card"><div class="icon">📘</div><h3>Class 9 English</h3><p>Lessons, poems, grammar and exam practice.</p><a href="#lessons9">Explore →</a></div>
+<div class="card"><div class="icon">📕</div><h3>Class 10 English</h3><p>Important topics, exercises and preparation.</p><a href="#lessons10">Explore →</a></div>
+<div class="card"><div class="icon">✏️</div><h3>Grammar</h3><p>Tenses, narration, voice, parts of speech and more.</p><a href="#grammar">Practice →</a></div>
+<div class="card"><div class="icon">📝</div><h3>Notes & Questions</h3><p>Quick revision material and important questions.</p><a href="#notes">View →</a></div>
+</div>
+</section>
+
+<section id="lessons9">
+<div class="section-title"><h2>Class 9 — Featured Lessons</h2><p>We can replace these with your exact board curriculum.</p></div>
+<div class="lesson-grid">
+<div class="lesson"><h3>📖 Reading & Comprehension</h3><p>Learn how to understand passages and answer questions clearly.</p><a href="#">Open lesson →</a></div>
+<div class="lesson"><h3>🧠 Vocabulary Building</h3><p>Improve meanings, synonyms, antonyms and sentence usage.</p><a href="#">Open lesson →</a></div>
+</div>
+</section>
+
+<section id="lessons10">
+<div class="section-title"><h2>Class 10 — Featured Lessons</h2><p>Exam-focused learning made easier.</p></div>
+<div class="lesson-grid">
+<div class="lesson"><h3>📚 Prose & Poetry</h3><p>Understand texts, themes, questions and literary ideas.</p><a href="#">Open lesson →</a></div>
+<div class="lesson"><h3>🎯 Writing Skills</h3><p>Practice applications, letters, stories, essays and other writing tasks.</p><a href="#">Open lesson →</a></div>
+</div>
+</section>
+
+<section id="grammar">
+<div class="section-title"><h2>Grammar Corner</h2><p>Strong grammar makes English easier.</p></div>
+<div class="grid">
+<div class="card"><div class="icon">⏰</div><h3>Tenses</h3><p>Present, past and future with easy examples.</p></div>
+<div class="card"><div class="icon">🔄</div><h3>Active & Passive Voice</h3><p>Learn transformations step by step.</p></div>
+<div class="card"><div class="icon">💬</div><h3>Direct & Indirect Speech</h3><p>Understand narration rules with practice.</p></div>
+<div class="card"><div class="icon">🔤</div><h3>Parts of Speech</h3><p>Nouns, pronouns, verbs, adjectives and more.</p></div>
+</div>
+</section>
+
+<section id="notes">
+<div class="section-title"><h2>Notes & Important Questions</h2><p>A space for your future downloadable study material.</p></div>
+<div class="lesson-grid">
+<div class="lesson"><h3>⭐ Important Questions</h3><p>Add chapter-wise short and long questions here.</p><a href="#">Coming soon →</a></div>
+<div class="lesson"><h3>📥 Downloadable Notes</h3><p>PDF notes can be added here when you're ready.</p><a href="#">Coming soon →</a></div>
+</div>
+</section>
+
+<section class="about" id="about">
+<div class="about-box"><h2>About the Teacher</h2><br>
+<p>Hello! I'm Muqadas, a BS English graduate passionate about making English simple, understandable and useful for matric students.</p>
+<p>My goal is to help students learn with confidence and prepare effectively for their exams.</p></div>
+</section>
+
+<section class="contact" id="contact">
+<div class="section-title"><h2>Contact</h2><p>Have a question? Send a message.</p></div>
+<form onsubmit="event.preventDefault(); alert('Thank you! This form is a demo. We can connect it to your email later.');">
+<input type="text" placeholder="Your name" required>
+<input type="email" placeholder="Your email" required>
+<textarea placeholder="Your message" required></textarea>
+<button class="btn" type="submit">Send Message</button>
+</form>
+</section>
+</main>
+
+<footer>
+<p>© 2026 English with Muqadas • Learn English with confidence.</p>
+</footer>
+</body>
+</html>
